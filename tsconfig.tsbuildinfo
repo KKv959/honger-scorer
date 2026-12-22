@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/scoring.test.ts","./src/scoring.ts","./src/storage.ts","./src/types.ts","./src/components/animatednumber.tsx","./src/components/historyview.tsx","./src/components/playereditormodal.tsx","./src/components/roundsview.tsx","./src/components/scoretrendchart.tsx","./src/components/scoringpad.tsx"],"version":"5.6.3"}

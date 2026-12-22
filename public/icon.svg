@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#991B1B"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="180" rx="40" fill="url(#bg)"/>
+  <rect x="34" y="22" width="112" height="136" rx="16" fill="#FFFDF9"/>
+  <text x="50" y="64" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="800" fill="#C81E1E">2</text>
+  <path d="M90 132 C90 132 54 108 54 84 C54 71 64 62 75 62 C82 62 87 66 90 71 C93 66 98 62 105 62 C116 62 126 71 126 84 C126 108 90 132 90 132 Z" fill="#C81E1E"/>
+</svg>
